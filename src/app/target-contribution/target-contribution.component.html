@@ -1,0 +1,45 @@
+<!-- <h2>Target contribution page under development</h2> -->
+<div class="container">
+  <ag-grid-angular
+    class="ag-theme-balham"
+    [gridOptions]="gridOptions"
+    oncontextmenu="return false;"
+    [rowClass]="'custom-hover'"
+    [rowData]="rowData"
+    (gridReady)="onGridReady($event)"
+    [isFullWidthRow]="isFullWidthRow"
+    style="height: 48.5rem; width: calc(100vw - 15.8rem)"
+  >
+  </ag-grid-angular>
+
+  <div class="budget-summary-box">
+    <div class="parent">
+      <div class="child-div">
+        <div class="text-box">Sum of gross Marketing Contribution</div>
+        <div class="number-box">
+          <input type="number" />
+        </div>
+      </div>
+      <div class="child-div">
+        <div class="text-box">Increase / Decrease in Budget</div>
+        <div class="number-box"><input type="number" /></div>
+      </div>
+    </div>
+    <div class="parent">
+      <div class="child-div">
+        <div class="text-box">Unallocated Expenses</div>
+        <div class="number-box"><input type="number" /></div>
+      </div>
+      <div class="child-div">
+        <div class="text-box">Debt Repayment this Period</div>
+        <div class="number-box"><input type="number" /></div>
+      </div>
+    </div>
+    <div class="parent">
+      <div class="child-div">
+        <div class="text-box">Expected Net Marketing Contribution</div>
+        <div class="number-box"><input type="number" /></div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+<div class="time-progress-bar-container">
+  <div class="time-left">
+    <span class="hour-minute-number">
+      {{ uiService.getTimer().hours.toString().padStart(2, '0') }}
+    </span>
+    <span class="hour-minute-text">
+      hours
+    </span>
+    <span class="hour-minute-number">
+      {{ uiService.getTimer().minutes.toString().padStart(2, '0') }}
+    </span>
+    <span class="hour-minute-text">
+      minutes
+    </span>
+    <span>
+      Remaining
+    </span>
+  </div>
+  <div class="progress-bar" [style.width.%]="((this.uiService.getTimer().hours * 60 * 60 + this.uiService.getTimer().minutes * 60 + this.uiService.getTimer().seconds)/totalTimeInSeconds)*100">
+  </div>
+</div>

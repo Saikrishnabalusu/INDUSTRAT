@@ -1,0 +1,189 @@
+<div class="sales-force-container">
+  <div class="sales-force-box">
+    <div class="sales-force-row">
+      <div class="column-data">
+        <div class="sub-heading">
+          Organisational Structure Code
+        </div>
+        <select
+          [(ngModel)]="this.salesForceData.organisational_structure_code"
+        >
+          <option [disabled]="false">Geography</option>
+          <option [disabled]="this.firmDetailsService.firmDetails.period_number == 1">Size</option>
+          <option [disabled]="this.firmDetailsService.firmDetails.period_number == 1">End Product</option>
+        </select>
+      </div>
+      <div class="column-data">
+        <div class="sub-heading">
+          Number of Salespersons
+        </div>
+        <input
+          type="number"
+          [ngClass]="{'red-text': this.salesForceData.number_of_sales_people >= 600 }"
+          (blur)="isNumberOfSalesPersonsValid(this.salesForceData.number_of_sales_people)"
+          [(ngModel)]="this.salesForceData.number_of_sales_people"
+        />
+      </div>
+      <div class="column-data">
+        <div class="sub-heading">
+          Sales Training Per Person ($000)
+        </div>
+        <input
+          type="number"
+          [ngClass]="{'red-text': this.salesForceData.sales_training >= 10000 }"
+          (blur)="isSalesTrainingBudgetValid(this.salesForceData.sales_training)"
+          [(ngModel)]="this.salesForceData.sales_training"
+        />
+      </div>
+    </div>
+    <div class="sales-force-header">
+      <div class="sub-heading">Allocation %</div>
+      <div class="sub-heading">Total %</div>
+    </div>
+    <div class="sales-force-row">
+      <div class="column">
+        Geography
+      </div>
+      <div class="column">
+          <span>East</span>
+          <input
+            type="text"
+            (blur)="calculateTotalAllocationPercentages()"
+            [(ngModel)]="this.salesForceData.geography.east"
+          />
+      </div>
+      <div class="column">
+        <span>Central</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.geography.central"
+        />
+      </div>
+      <div class="column">
+        <span>West</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.geography.west"
+        />
+      </div>
+      <div class="column">
+        <p [ngClass]="{'red-text': geographyTotalAllocationPercentage != 100 }">
+          {{geographyTotalAllocationPercentage}}
+        </p>
+      </div>
+    </div>
+    <div class="sales-force-row">
+      <div class="column">
+        Size
+      </div>
+      <div class="column">
+        <span>Small</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.size.small"
+        />
+      </div>
+      <div class="column">
+        <span>Medium</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.size.medium"
+        />
+      </div>
+      <div class="column">
+        <span>Large</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.size.large"
+        />
+      </div>
+      <div class="column">
+        <p [ngClass]="{'red-text': sizeTotalAllocationPercentage != 100 }">
+          {{sizeTotalAllocationPercentage}}
+        </p>
+      </div>
+    </div>
+    <div class="sales-force-row">
+      <div class="column">
+        End Product
+      </div>
+      <div class="column">
+        <span>Consumer Goods</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.end_product.consumer_goods"
+        />
+      </div>
+      <div class="column">
+        <span>Communication</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.end_product.communication"
+        />
+      </div>
+      <div class="column">
+        <span>Instrumentation</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.end_product.instrumentation"
+        />
+      </div>
+      <div class="column">
+        <p [ngClass]="{'red-text': endProductTotalAllocationPercentage != 100 }">
+          {{endProductTotalAllocationPercentage}}
+        </p>
+      </div>
+    </div>
+    <div class="sales-force-row">
+      <div class="dmu-column">
+        DMU
+      </div>
+      <div class="dmu-column">
+        <span>General Manager</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.dmu.general_manager"
+        />
+      </div>
+      <div class="dmu-column">
+        <span>Purchasing Manager</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.dmu.purchasing_manager"
+        />
+      </div>
+      <div class="dmu-column">
+        <span>Product Manager</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.dmu.product_manager"
+        />
+      </div>
+      <div class="dmu-column">
+        <span>Engineering Manager</span>
+        <input
+          type="text"
+          (blur)="calculateTotalAllocationPercentages()"
+          [(ngModel)]="this.salesForceData.dmu.engineer_manager"
+        />
+      </div>
+      <div class="dmu-column">
+        <p [ngClass]="{'red-text': dmuTotalAllocationPercentage != 100 }">
+          {{dmuTotalAllocationPercentage}}
+        </p>
+      </div>
+    </div>
+  </div>
+
+</div>

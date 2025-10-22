@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  /*width: calc(100vw - 15.8rem);*/
+  /*min-width: 1050px;*/
+  /*min-height: 10rem;*/
+  /*display: flex;*/
+  /*gap: 60px;*/
+  width: calc(100vw - 15.5rem);
+  min-width: 800px;
+  height: calc(100vh - 12rem);
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  background-color: #fcfcff;
+}
+.left {
+  width: 50%;
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+.Right {
+  width: 50%;
+  padding-right: 1rem;
+}
+.heading-bar {
+  background-color: #ffffff;
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  width: 25rem;
+  height: 3rem;
+  font-size: 0.9rem;
+  font-weight: var(--font-weight-bold);
+  color: #002e25;
+}
+
+.my-header-class {
+  white-space: normal;
+  display: block;
+  overflow: visible;
+  padding: 1px;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+/* your-component-name.component.css */
+.container .ag-theme-balham .custom-hover {
+  background-color: red; /* Set the hover color to red */
+}
+.ag-theme-balham {
+  --ag-odd-row-background-color: #f7f8fa;
+  /* --ag-header-column-separator-display: block;
+  --ag-header-column-separator-height: 100%;
+  --ag-header-column-separator-width: 2px;
+  --ag-header-column-separator-color: #efeff0; */
+}
+.ag-center-cols-viewport {
+  overflow-x: hidden;
+  font-weight: var(--font-weight-medium);
+}
+
+.ag-theme-balham .ag-header-cell {
+  border-right: 1px solid #efeff0;
+}
+
+.ag-root-wrapper {
+  border: 2px solid #efeff0;
+}
+
+.ag-cell-inline-editing,
+.ag-cell-focus {
+  border: 2px solid #6366f1 !important;
+  border-radius: 2px;
+}
+
+.ag-header {
+  border-bottom: 2px solid #efeff0;
+}
+
+.ag-header-cell-label {
+  justify-content: center;
+  text-align: center;
+}
+
+.ag-theme-balham .ag-cell {
+  border-right: 1px solid #efeff0;
+  text-align: center;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cell-font {
+}
+
+.ag-header-cell {
+}

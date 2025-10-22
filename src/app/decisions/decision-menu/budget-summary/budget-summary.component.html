@@ -1,0 +1,38 @@
+<div class="budget-summary-box">
+  <div class="parent">
+    <div class="child-div">
+      <div class="text-box">
+        Maximum Spending Allowed
+      </div>
+      <div class="number-box">
+        <div>{{this.totalAvailableBudget | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+      </div>
+    </div>
+    <div class="child-div">
+      <div class="text-box">
+        Total Debt After Present Entries
+      </div>
+      <div class="number-box">
+        $0 K
+      </div>
+    </div>
+  </div>
+  <div class="parent">
+    <div class="child-div">
+      <div class="text-box">
+        Funds Available After Present Entries
+      </div>
+      <div class="number-box">
+        <div>{{this.fundsAvailableAfterAllExpenses | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+      </div>
+    </div>
+    <div class="child-div">
+      <div class="text-box">
+        Net Contribution Forecast
+      </div>
+      <div class="number-box">
+        $56345 K
+      </div>
+    </div>
+  </div>
+</div>

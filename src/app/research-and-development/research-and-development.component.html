@@ -1,0 +1,31 @@
+<div class="main-container">
+  <div class="Research-container">
+    <p>Research</p>
+    <div class="tech-code-investment-box">
+      <div class="tech-code-investment">
+        <span>Technology Code</span>
+        <select class="tech-code-investment-input-box" [(ngModel)]="rAndDDetails.research_code">
+          <option value="NONE" selected>NONE</option>
+          <option *ngFor="let code of techCodes" [value]="code.value">{{ code.label }}</option>
+        </select>
+      </div>
+      <div class="tech-code-investment">
+        <span>Investment</span>
+        $(000)<input class="tech-code-investment-input-box" type="number" placeholder="0.0" [(ngModel)]="rAndDDetails.investment"/>
+      </div>
+    </div>
+  </div>
+
+  <div class="development-container">
+    <p>Development</p>
+    <!-- table -->
+    <ag-grid-angular
+      class="ag-theme-balham"
+      [gridOptions]="gridOptions"
+      oncontextmenu="return false;"
+      [rowClass]="'custom-hover'"
+      (gridReady)="onGridReady($event)"
+    >
+    </ag-grid-angular>
+  </div>
+</div>

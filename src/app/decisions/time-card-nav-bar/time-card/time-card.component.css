@@ -1,0 +1,37 @@
+.time-card-container {
+  width: 13rem;
+  display: flex;
+  justify-content: space-between; /* Center the child horizontally */
+  align-items: center; /* Center the child vertically */
+}
+
+.timer {
+  width: 4rem;
+}
+
+.number {
+  display: flex;
+  justify-content: center; /* Center the child horizontally */
+  align-items: center; /* Center the child vertically */
+  font-weight: var(--font-weight-semibold);
+  font-size: 1rem;
+}
+
+.number .number-bg{
+  display: flex;
+  justify-content: center; /* Center the child horizontally */
+  align-items: center; /* Center the child vertically */
+  background-color: black;
+  border-radius: 50%;
+  height: 2.2rem;
+  width: 2.2rem;
+  color: white;
+}
+
+.text {
+  display: flex;
+  justify-content: center; /* Center the child horizontally */
+  align-items: center; /* Center the child vertically */
+  font-weight: var(--font-weight-semibold);
+  font-size: 0.7rem;
+}

@@ -1,0 +1,32 @@
+<div class="time-card-container">
+  <div class="timer">
+    <div class="number">
+      <div class="number-bg">
+      {{uiService.getTimer().hours.toString().padStart(2, '0')}}
+      </div>
+    </div>
+    <div class="text">
+      HOUR
+    </div>
+  </div>
+  <div class="timer">
+    <div class="number">
+      <div class="number-bg">
+        {{uiService.getTimer().minutes.toString().padStart(2, '0')}}
+      </div>
+    </div>
+    <div class="text">
+      MINUTE
+    </div>
+  </div>
+  <div class="timer">
+    <div class="number">
+      <div class="number-bg">
+        {{(uiService.getTimer().seconds).toString().padStart(2, '0')}}
+      </div>
+    </div>
+    <div class="text">
+      SECOND
+    </div>
+  </div>
+</div>

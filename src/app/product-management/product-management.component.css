@@ -1,0 +1,64 @@
+/*.my-header-class {*/
+/*  white-space: normal;*/
+/*  display: block;*/
+/*  overflow: visible;*/
+/*  padding: 1px;*/
+/*  font-size: 0.8rem;*/
+/*  font-weight: var(--font-weight-semibold);*/
+/*}*/
+
+/*.ag-center-cols-viewport {*/
+/*  overflow-x: hidden;*/
+/*  font-weight: var(--font-weight-medium);*/
+/*}*/
+
+/*.ag-theme-balham {*/
+/*  --ag-odd-row-background-color: #edf4fc;*/
+/*}*/
+
+/*.ag-theme-balham .ag-header-cell {*/
+/*  border-right: 1px solid #efeff0;*/
+/*}*/
+
+/*.ag-root-wrapper {*/
+/*  border: 2px solid #efeff0;*/
+/*}*/
+
+/*.ag-cell-inline-editing,*/
+/*.ag-cell-focus {*/
+/*  border: 2px solid #6366f1 !important;*/
+/*  border-radius: 2px;*/
+/*}*/
+
+/*.ag-header {*/
+/*  border-bottom: 2px solid #efeff0;*/
+/*}*/
+
+/*.ag-header-cell-label {*/
+/*  justify-content: center;*/
+/*  text-align: center;*/
+/*}*/
+
+/*.ag-theme-balham .ag-cell {*/
+/*  border-right: 1px solid #efeff0;*/
+/*  text-align: center;*/
+/*  padding-left: 0px !important;*/
+/*  padding-right: 0px !important;*/
+/*  display: flex;*/
+/*  justify-content: center;*/
+/*  align-items: center;*/
+/*}*/
+
+/*.cell-font {*/
+/*}*/
+
+/*.ag-header-cell {*/
+/*}*/
+
+
+/*.ag-header-group-cell {*/
+/*  display: flex;*/
+/*  align-items: center;*/
+/*  justify-content: center;*/
+/*  font-weight: var(--font-weight-semibold);*/
+/*}*/

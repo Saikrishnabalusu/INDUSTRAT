@@ -1,0 +1,54 @@
+<div class="container">
+  <div class="logos">
+    <div class = "app-logo">
+      <img id="indus-logo" src="../assets/icons/logo-new.png" alt="" />
+    </div>
+    <img id="man-logo" src="../assets/icons/Login-logo.png" alt="man-logo" />
+  </div>
+  <div class="login-form">
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <div class="titles">
+        <h2>Welcome Back</h2>
+      </div>
+      <div class="form-field invalid-input" *ngIf="!this.loginService.isCredentialValid">
+        Username or Password is invalid
+      </div>
+      <div class = "form-field">
+        <div>Username</div>
+        <div class = "input-box">
+          <img src="../assets/icons/user-icon.png" alt="" />
+          <input
+            type="text"
+            id="username"
+            formControlName="username"
+            placeholder="Enter your username"
+          />
+        </div>
+        <div class="invalid-input" *ngIf="loginForm.controls.username.touched && !loginForm.controls.username.valid">
+          Username is required.
+        </div>
+      </div>
+
+      <div class = "form-field">
+        <div>Password</div>
+        <div class = "input-box">
+          <img src="../assets/icons/lock-icon.png" alt="" />
+          <input
+            id="password"
+            type="password"
+            placeholder="Enter your password"
+            formControlName="password"
+          />
+        </div>
+        <div class="invalid-input" *ngIf="loginForm.controls.password.touched && !loginForm.controls.password.valid">
+          Password is required.
+        </div>
+      </div>
+
+      <div class="form-field">
+        <button type="submit"> LOGIN </button>
+      </div>
+    </form>
+  </div>
+</div>
+

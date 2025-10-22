@@ -1,0 +1,139 @@
+<!--<div class="container">-->
+<!--  <div-->
+<!--    class="bold heading property"-->
+<!--    style="-->
+<!--      background-color: #e4f1ea;-->
+<!--      border-radius: 0.2rem, 0.2rem, 0px, 0px;-->
+<!--      position: fixed;-->
+<!--    "-->
+<!--  >-->
+<!--    <span style="margin-left: 0.2rem">Spending Budget Details</span>-->
+<!--    <button (click)="onClose()" class="close-popup">-->
+<!--      <span style="margin-right: 0.4rem"> X </span>-->
+<!--    </button>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Original Allocation</span>-->
+<!--    <span id="OAV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Increase/Decrease</span>-->
+<!--    <span id="I/DV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="bold property">-->
+<!--    <span style="margin-left: 0.2rem">Maximum Spending Allowed</span>-->
+<!--    <span id="MSAV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="empty">-->
+<!--    <div></div>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Product Promotion</span>-->
+<!--    <span id="PPV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Product Advertising</span>-->
+<!--    <span id="PAV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Salesforce</span>-->
+<!--    <span id="SFV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Technical Force</span>-->
+<!--    <span id="TFV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Corporate marketing</span>-->
+<!--    <span id="CMV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Research Investment</span>-->
+<!--    <span id="RIV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Development Investment</span>-->
+<!--    <span id="DI-V" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="property">-->
+<!--    <span style="margin-left: 0.2rem">Market Information</span>-->
+<!--    <span id="MIV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="bold property">-->
+<!--    <span style="margin-left: 0.2rem">Total Expenses </span>-->
+<!--    <span id="TEV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="empty">-->
+<!--    <div></div>-->
+<!--  </div>-->
+<!--  <div class="bold property">-->
+<!--    <span style="margin-left: 0.2rem">Funds Available</span>-->
+<!--    <span id="FAV" style="margin-right: 0.2rem">$2340</span>-->
+<!--  </div>-->
+<!--  <div class="empty">-->
+<!--    <div></div>-->
+<!--  </div>-->
+<!--</div>-->
+
+<div class="budget-popup-container">
+  <div class="budget-popup-row budget-popup-header">
+    <div>Spending Budget Details</div>
+    <button class="popup-close-button" (click)="onClose()">X</button>
+  </div>
+  <div class="budget-popup-row">
+    <div>Original Budget</div>
+    <div>{{this.budgetPopupData.original_budget | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row">
+    <div>Increase/Decrease</div>
+    <div>{{this.budgetPopupData.increase_or_decrease | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row budget-popup-sub-header">
+    <div>Maximum Spending Allowed</div>
+    <div>{{this.totalAvailableBudget | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row empty-row">
+  </div>
+  <div class="budget-popup-row">
+    <div>Product Promotion</div>
+    <div>{{this.budgetPopupData.product_promotion_cost | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row">
+    <div>Product Advertising</div>
+    <div>{{this.budgetPopupData.product_advertising_cost | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row">
+    <div>Sales Force</div>
+    <div>{{this.budgetPopupData.sales_force_cost | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row">
+    <div>Technical Force</div>
+    <div>{{this.budgetPopupData.technical_force_cost | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row">
+    <div>Corporate Marketing</div>
+    <div>{{this.budgetPopupData.corporate_marketing_cost | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row">
+    <div>Research Investment</div>
+    <div>{{this.budgetPopupData.research_investment | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row">
+    <div>Development Investment</div>
+    <div>{{this.budgetPopupData.development_investment | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row">
+    <div>Market Investment</div>
+    <div>{{this.budgetPopupData.market_investment | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row budget-popup-sub-header">
+    <div>Total Expenses</div>
+    <div>{{this.totalExpenses | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+  <div class="budget-popup-row empty-row">
+  </div>
+  <div class="budget-popup-row budget-popup-sub-header">
+    <div>Funds Available</div>
+    <div>{{this.fundsAvailableAfterAllExpenses | currency:'USD':'symbol':'1.0-0' | kDollar}}</div>
+  </div>
+</div>

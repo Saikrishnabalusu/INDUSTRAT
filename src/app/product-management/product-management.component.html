@@ -1,0 +1,12 @@
+<ag-grid-angular
+  #productManagementGrid
+  style="width:calc(100vw - 15.5rem); min-width: 756px;"
+  class="ag-theme-balham"
+  [gridOptions]="gridOptions"
+  oncontextmenu="return false;"
+  (gridReady)="onGridReady($event)">
+</ag-grid-angular>
+<div #contextMenuContainer></div>
+<!--<div #editorPopupParent style="position: absolute; visibility: hidden;"></div>-->
+
+

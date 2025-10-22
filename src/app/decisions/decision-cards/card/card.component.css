@@ -1,0 +1,144 @@
+.card {
+  background: #FFFFFF;
+  box-shadow: 0.2rem 0.2rem 0.4rem 0.4rem #E5E5F561;
+  border-radius: 0.6rem;
+  opacity: 1;
+  width: 13.15rem;
+  height: 6rem;
+  margin: 0.6rem;
+  display: grid;
+  justify-content: center; /* Center the child horizontally */
+  align-items: center; /* Center the child vertically */
+  font-weight: var(--font-weight-semibold);
+  font-size: 0.75rem;
+  transform: scale(1);
+  cursor: pointer;
+}
+
+.card .child {
+  width: inherit;
+  height: inherit;
+  display: grid;
+  justify-content: center; /* Center the child horizontally */
+  align-items: center; /* Center the child vertically */
+
+}
+
+img {
+  height: 2.6rem;
+  width: 2.6rem;
+
+}
+
+.default{
+  position: absolute;
+  opacity: 1;
+}
+
+.onHover {
+  opacity: 0;
+}
+
+.card .child:hover .onHover{
+  opacity: 1;
+}
+
+.card .child:hover .default{
+  opacity: 0;
+}
+
+.card .child:hover {
+  transition: transform 0.1s ease;
+  transform: scale(1.06);
+  border-radius: 13px;
+  opacity: 1;
+}
+
+.card .child:active {
+  transform: scale(1.01);
+  border-radius: 13px;
+  opacity: 1;
+}
+
+.card .child:not(:hover) {
+  transform: scale(1);
+  border-radius: 13px;
+  transition: background 0.8s ease;
+}
+
+.card .child div {
+  display: flex;
+  align-items: center;
+  justify-content: center
+}
+
+.card:hover {
+  box-shadow: 1rem 1rem 0.5rem #E5E5F561;
+}
+
+/*.product-management:hover {*/
+/*  background: #F5E5FD;*/
+/*}*/
+
+/*.research-and-development:hover {*/
+/*  background: #E3F8FB;*/
+/*}*/
+
+/*.sales-force:hover {*/
+/*  background: #FEE5E1;*/
+
+/*}*/
+
+/*.corporate-communications:hover {*/
+/*  background: #E2E8FF;*/
+/*}*/
+
+/*.technical-force:hover {*/
+/*  background: #E3F8FB;*/
+/*}*/
+
+/*.licensing:hover {*/
+/*  background: #FCDCDA;*/
+/*}*/
+
+/*.market-research:hover {*/
+/*  background: #F5E5FD;*/
+/*}*/
+
+/*.fund-transfer:hover {*/
+/*  background: #D5EEFF;*/
+/*}*/
+
+/*.debt:hover {*/
+/*  background: #FCFECB;*/
+/*}*/
+
+/*.company-reports:hover {*/
+/*  background: #E2E8FF;*/
+/*}*/
+
+/*.market-research-reports:hover {*/
+/*  background: #E3F8FB;*/
+/*}*/
+
+/*.extra-market-research-reports:hover {*/
+/*  background: #F5E5FD;*/
+/*}*/
+
+/*.budget-report:hover {*/
+/*  background: #E2E8FF;*/
+/*}*/
+
+/*.target-contribution:hover {*/
+/*  background: #FCFECB;*/
+/*}*/
+
+/*.mail-box:hover {*/
+/*  background: #FEE5E1;*/
+/*}*/
+
+/*.decision-support:hover {*/
+/*  background: #D5EEFF;*/
+/*}*/
+
+

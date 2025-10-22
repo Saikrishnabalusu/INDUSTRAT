@@ -1,0 +1,34 @@
+<div class="container">
+  <div class="group">
+    <div class="group-heading">
+      Decisions
+    </div>
+    <div class="group-content">
+      <div  *ngFor = "let card of decisionsCardItems">
+        <app-card [card]="card" (click)="onCardClick(card)"></app-card>
+      </div>
+    </div>
+  </div>
+  <div class="group">
+    <div class="group-heading">
+      Reports
+    </div>
+    <div class="group-content">
+      <div  *ngFor = "let card of reportsCardItems">
+        <app-card [card]="card" (click)="onCardClick(card)"></app-card>
+      </div>
+    </div>
+  </div>
+  <div class="group">
+    <div class="group-heading">
+      Tools
+    </div>
+    <div class="group-content">
+      <div  *ngFor = "let card of toolsCardItems">
+        <app-card [card]="card" (click)="onCardClick(card)"></app-card>
+      </div>
+    </div>
+  </div>
+
+</div>
+

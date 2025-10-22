@@ -1,0 +1,58 @@
+
+<div class="container">
+  <div class="side-navbar">
+    <span >Decisions</span>
+    <app-menu-button *ngFor = "let decision of uiService.decisions" [btnData]="decision" (onNavButtonClick)="emitValidationEventToProcessNavigation($event)"></app-menu-button>
+    <span>Reports</span>
+    <app-menu-button *ngFor = "let report of uiService.reports" [btnData]="report" (onNavButtonClick)="emitValidationEventToProcessNavigation($event)"></app-menu-button>
+    <span>Tools</span>
+    <app-menu-button *ngFor = "let tool of uiService.tools" [btnData]="tool" (onNavButtonClick)="emitValidationEventToProcessNavigation($event)"></app-menu-button>
+  </div>
+  <div class="main-content">
+<!--    <div class="time-card">-->
+<!--      <app-time-card></app-time-card>-->
+<!--    </div>-->
+    <div class="budget-box">
+      <app-budget-summary></app-budget-summary>
+    </div>
+    <div class="router">
+      <router-outlet></router-outlet>
+    </div>
+    <div *ngIf="showBudgetPopup" class="content-div" [style.left.px]="contentX" [style.top.px]="contentY" (mousedown)="onMouseDown($event)">
+      <app-budget-popup (closePopup)="displayBudgetPopup()"></app-budget-popup>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

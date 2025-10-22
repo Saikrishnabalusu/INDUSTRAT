@@ -1,0 +1,162 @@
+.container {
+  border-radius: 10px;
+  width: calc(100vw - 18rem);
+  min-height: 10rem;
+  /* padding: 0px 20px 0px 20px; */
+  padding-left: 30px;
+  padding-right: 20px;
+}
+.heading-bar {
+  background-color: #e4f1ea;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-bold);
+  color: #000000;
+  border-radius: 10px 10px 0px 0px;
+}
+
+input {
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 6rem;
+  height: 2rem;
+  background: rgba(249, 250, 252, 0.5) 0% 0% no-repeat padding-box;
+  border-radius: 1rem;
+  font-size: 0.85rem;
+  font-weight: var(--font-weight-bold);
+}
+
+input:focus {
+  outline: none;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+input {
+  width: inherit;
+  height: inherit;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+.my-header-class {
+  white-space: normal;
+  display: block;
+  overflow: visible;
+  padding: 1px;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+/* your-component-name.component.css */
+.container .ag-theme-balham .custom-hover {
+  background-color: red; /* Set the hover color to red */
+}
+
+.ag-center-cols-viewport {
+  overflow-x: hidden;
+  font-weight: var(--font-weight-medium);
+}
+
+.ag-theme-balham {
+  --ag-odd-row-background-color: #edf4fc;
+  --ag-header-column-separator-display: block;
+  --ag-header-column-separator-height: 100%;
+  --ag-header-column-separator-width: 2px;
+  --ag-header-column-separator-color: #efeff0;
+}
+
+.ag-theme-balham .ag-header-cell {
+  border-right: 1px solid #efeff0;
+}
+
+.ag-root-wrapper {
+  border: 2px solid #efeff0;
+}
+
+.ag-cell-inline-editing,
+.ag-cell-focus {
+  border: 2px solid #6366f1 !important;
+  border-radius: 2px;
+}
+
+.ag-header {
+  border-bottom: 2px solid #efeff0;
+}
+
+.ag-header-cell-label {
+  justify-content: center;
+  text-align: center;
+}
+
+.ag-theme-balham .ag-cell {
+  border-right: 1px solid #efeff0;
+  text-align: center;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cell-font {
+}
+
+.ag-header-cell {
+}
+
+.budget-summary-box {
+  /*width: 36rem;*/
+  height: 7rem;
+  opacity: 1;
+  /*display: flex;*/
+  /*justify-content: center;*/
+  /*align-items: center;*/
+}
+
+.budget-summary-box .parent {
+  display: flex;
+  height: 33%;
+  justify-content: center;
+  align-items: center;
+}
+
+.budget-summary-box .parent .child-div {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  color: #002e25;
+}
+
+.budget-summary-box .parent .child-div .number-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 6rem;
+  height: 2rem;
+  background-color: gray;
+  /* background: rgba(249, 250, 252, 0.5) 0% 0% no-repeat padding-box; */
+  border-radius: 1rem;
+  font-size: 0.85rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.budget-summary-box .parent .child-div .text-box {
+  display: flex;
+  align-items: center;
+  width: 10rem;
+  height: 2rem;
+  opacity: 1;
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-semibold);
+  text-align: left;
+}

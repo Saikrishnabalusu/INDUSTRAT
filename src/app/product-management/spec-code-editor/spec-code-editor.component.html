@@ -1,0 +1,21 @@
+<!-- your-component-name.component.html -->
+<div class="spec-code-container">
+  <div class="container">
+    <div class="heading-bar">
+      <div style="margin-left: 1rem">
+        Select Project
+      </div>
+      <div class="close-popup-btn" (click)="closePopup(this.params.value)">
+        Close
+      </div>
+    </div>
+    <ag-grid-angular
+      id="spec-code-grid"
+      class="ag-theme-balham"
+      [gridOptions]="gridOptions"
+      oncontextmenu="return false;"
+      [rowClass]="'custom-hover'"
+      (gridReady)="onGridReady($event)">
+    </ag-grid-angular>
+  </div>
+</div>

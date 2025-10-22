@@ -1,0 +1,24 @@
+.container {
+  background-image: url("../../../assets/icons/wave.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  flex: 1 1 auto; /* Let the decision menu take the remaining vertical space */
+  overflow-y: auto; /* Enable scrolling if the content overflows */
+}
+
+.group {
+  margin-left: 1.7rem;
+}
+
+.group-heading {
+  font-size: 0.9rem;
+  font-weight: var(--font-weight-bold);
+  margin-top: 0.5rem;
+}
+
+.group-content {
+  display: flex;
+  flex-wrap: wrap;
+}

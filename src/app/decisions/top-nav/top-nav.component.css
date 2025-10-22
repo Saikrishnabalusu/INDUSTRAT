@@ -1,0 +1,91 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 2.85rem;
+  border-bottom: 0.1rem solid #EFEFF0;
+  font-size: 0.7rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.logo {
+  order: 1;
+  margin-left: 1.7rem;
+  padding-right: 1.6rem;
+  border-right: 0.1rem solid #EFEFF0;
+}
+
+.logo img {
+  height: 2.5rem;
+  width: 12.1rem;
+}
+
+.top-nav-btn {
+  display: flex;
+  justify-content: center; /* Center the child horizontally */
+  align-items: center; /* Center the child vertically */
+  border-radius: 5px;
+  height: 2.0rem;
+  cursor: pointer;
+}
+
+.top-nav-btn:hover {
+  transform: scale(1.05);
+}
+
+.top-nav-btn:active {
+  transform: scale(1.01);
+}
+
+.print-save-btns {
+  order: 2;
+  display: flex;
+  /*flex-grow: 1;*/
+}
+
+.print-save-btns .print {
+  margin-left: 1.6rem;
+  background: #F7F8FA ;
+  color: black;
+  width: 5rem
+}
+
+.print-save-btns .save {
+  margin-left: 1.6rem;
+  background: #F7F8FA ;
+  color: black;
+  width: 5rem
+}
+
+
+.print-save-btns img {
+  height: 1rem;
+  width: 1rem;
+  padding-right: 0.3rem;
+}
+
+.time-progress-bar {
+  order: 3;
+  /*display: flex;*/
+  flex-grow: 1;
+  padding-left: 5rem;
+}
+
+.submit-profile-btns {
+  order: 4;
+  display: flex;
+  color: white;
+}
+
+.submit-profile-btns .submit {
+  background: #037F3B;
+  margin-right: 0.3rem;
+  width: 9rem;
+}
+
+.submit-profile-btns .profile {
+  background: black;
+  width: 2rem;
+  margin-right: 1.7rem;
+}
+

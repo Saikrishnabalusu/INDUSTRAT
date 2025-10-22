@@ -1,0 +1,192 @@
+.btn-container {
+  width: 12rem;
+  height: 2.2rem;
+  border-radius: 3px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-semibold);
+  text-align: center;
+  padding-left: 0.3rem;
+
+}
+
+.child {
+  height: inherit;
+  width: inherit;
+  border-radius: 0.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  padding-left: 0.3rem;
+  background: #F7F8FA ;
+  color: #707070;
+}
+
+.btn-container:hover {
+  transition: transform 0.1s ease;
+  transform: scale(1.06);
+  border-radius: 0.2rem;
+  opacity: 1;
+  cursor: pointer;
+}
+
+.btn-container:active {
+  transition: transform 0.1s ease;
+  transform: scale(1.01);
+  border-radius: 0.2rem;
+  opacity: 1;
+}
+
+.product-management-bg {
+  background: #BE66F9;
+}
+
+.research-and-development-bg {
+  background: #26C5D9;
+}
+
+.sales-force-bg {
+  background: #FA5838;
+}
+
+.corporate-communications-bg {
+  background: #6B77C2;
+}
+
+.technical-force-bg {
+  background: #2AC5D9;
+}
+
+.licensing-bg {
+  background: #DB433C;
+}
+
+.market-research-bg {
+  background: #C06CF9;
+}
+
+.fund-transfer-bg {
+  background: #234856;
+}
+
+.debt-bg {
+  background: #D2DA51;
+}
+
+.company-reports-bg {
+  background: #6F7AC4;
+}
+
+.market-research-reports-bg {
+  background: #2EC6DA;
+}
+
+.extra-market-research-reports-bg {
+  background: #C06CF9;
+}
+
+.budget-report-bg {
+  background: #6C78C2;
+}
+
+.target-contribution-bg {
+  background: #D4DB55;
+}
+
+.mail-box-bg {
+  background: #FA5838;
+}
+
+.decision-support-bg {
+  background: #284D5B;
+}
+
+.template-contracts-bg {
+  background: #2AC5D9;
+}
+
+.product-management:hover, .product-management-active {
+  background: #F5E5FD;
+  color: black;
+}
+
+.research-and-development:hover, .research-and-development-active {
+  background: #E3F8FB;
+  color: black;
+}
+
+.sales-force:hover, .sales-force-active {
+  background: #FEE5E1;
+  color: black;
+}
+
+.corporate-communications:hover, .corporate-communications-active {
+  background: #E2E8FF;
+  color: black;
+}
+
+.technical-force:hover, .technical-force-active {
+  background: #E3F8FB;
+  color: black;
+}
+
+.licensing:hover, .licensing-active {
+  background: #FCDCDA;
+  color: black;
+}
+
+.market-research:hover, .market-research-active {
+  background: #F5E5FD;
+  color: black;
+}
+
+.fund-transfer:hover, .fund-transfer-active {
+  background: #D5EEFF;
+  color: black;
+}
+
+.debt:hover, .debt-active {
+  background: #FCFECB;
+  color: black;
+}
+
+.company-reports:hover, .company-reports-active {
+  background: #E2E8FF;
+  color: black;
+}
+
+.market-research-reports:hover, .market-research-reports-active {
+  background: #E3F8FB;
+  color: black;
+}
+
+.extra-market-research-reports:hover, .extra-market-research-reports-active {
+  background: #F5E5FD;
+  color: black;
+}
+
+.budget-report:hover, .budget-report-active {
+  background: #E2E8FF;
+  color: black;
+}
+
+.target-contribution:hover, .target-contribution-active {
+  background: #FCFECB;
+  color: black;
+}
+
+.mail-box:hover, .mail-box-active {
+  background: #FEE5E1;
+  color: black;
+}
+
+.decision-support:hover, .decision-support-active {
+  background: #D5EEFF;
+  color: black;
+}
+
+.template-contracts:hover, .template-contracts-active {
+  background: #E3F8FB;
+  color: black;
+}

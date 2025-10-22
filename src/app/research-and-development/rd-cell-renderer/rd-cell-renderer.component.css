@@ -1,0 +1,19 @@
+.cell-bg {
+  border-radius: 10px;
+  width: inherit;
+  height: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+:host {
+  justify-content: center;
+  align-items: center;
+  display: flex; /* Ensures the component takes full width of the cell */
+  height: 90%; /* Makes the component take full height of the cell */
+  width: 90%; /* Makes the component take full width of the cell */
+  /*background-color: #yourBackgroundColor; !* Set your desired background color *!*/
+}

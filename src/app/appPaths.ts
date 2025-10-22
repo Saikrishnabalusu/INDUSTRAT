@@ -1,0 +1,22 @@
+export const AppPaths = {
+  LOGIN: 'login',
+  START: 'start',
+  HOME: 'home',
+  DECISIONS: 'decisions',
+  PRODUCT_MANAGEMENT: 'product-management',
+  RESEARCH_AND_DEVELOPMENT: 'research-and-development',
+  SALES_FORCE: 'sales-force',
+  TECHNICAL_FORCE: 'technical-force',
+  MARKET_RESEARCH: 'market-research',
+  LICENSING: 'licensing',
+  CORPORATE_COMMUNICATION: 'corporate-communication',
+  DEBT_POSITION: 'debt-position',
+  FUND_TRANSFER: 'fund-transfer',
+  COMPANY_REPORTS: 'company-reports',
+  MARKET_RESEARCH_REPORTS: 'market-research-reports',
+  EXTRA_MARKET_RESEARCH_REPORTS: 'extra-market-research-reports',
+  TARGET_CONTRIBUTION: 'target-contribution',
+  MAIL_BOX: 'mail-box',
+  DECISION_SUPPORT: 'decision-support',
+  TEMPLATE_CONTRACTS: 'template-contracts'
+};

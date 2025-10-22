@@ -1,0 +1,114 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  min-width: 1080px;
+  /*position: fixed;*/
+}
+
+.topNavBar {
+  top: 0;
+  width: 100%;
+  flex: 0 1 auto;
+  z-index: 100; /* Ensure the top nav is above other content */
+}
+
+.time-card-nav-bar {
+}
+
+.decision-card {
+}
+
+.decision-menu {
+  flex: 1 1 auto; /* Let the decision menu take the remaining vertical space */
+  overflow-y: auto; /* Enable scrolling if the content overflows */
+}
+
+.bottom-nav{
+  flex: 0 1 2rem;
+  bottom: 0;
+  width: 100%;
+  height: 1rem;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 1rem;
+  align-items: center;
+  font-size: 0.8rem;
+  padding-top: 10px; /* Example padding */
+  border-top: 0.1rem solid #EFEFF0;
+  z-index: 100; /* Ensure the bottom nav is above other content */
+  font-weight: var(--font-weight-semibold);
+}
+
+.bottom-nav span {
+  margin-right: 2rem;
+  padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+  background: #F9FAFC;
+  border-radius: 2rem;
+  opacity: 1;
+}
+
+.product-management:hover {
+  background: #F5E5FD;
+}
+
+.research-and-development:hover {
+  background: #E3F8FB;
+}
+
+.sales-force:hover {
+  background: #FEE5E1;
+}
+
+.corporate-communications:hover {
+  background: #E2E8FF;
+}
+
+.technical-force:hover {
+  background: #E3F8FB;
+}
+
+.licensing:hover {
+  background: #FCDCDA;
+}
+
+.market-research:hover {
+  background: #F5E5FD;
+}
+
+.fund-transfer:hover {
+  background: #D5EEFF;
+}
+
+.debt:hover {
+  background: #FCFECB;
+}
+
+.company-reports:hover {
+  background: #E2E8FF;
+}
+
+.market-research-reports:hover {
+  background: #E3F8FB;
+}
+
+.extra-market-research-reports:hover {
+  background: #F5E5FD;
+}
+
+.budget-report:hover {
+  background: #E2E8FF;
+}
+
+.target-contribution:hover {
+  background: #FCFECB;
+}
+
+.mail-box:hover {
+  background: #FEE5E1;
+}
+
+.decision-support:hover {
+  background: #D5EEFF;
+}

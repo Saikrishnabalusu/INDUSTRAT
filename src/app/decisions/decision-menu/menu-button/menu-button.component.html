@@ -1,0 +1,7 @@
+<div class="btn-container {{btnData.styleClassName}}-bg">
+    <div class="child"
+         [ngClass]="valueMatchesExistingData() ? btnData.styleClassName + '-active' : btnData.styleClassName "
+         (click)="setActiveItem(btnData)">
+      {{btnData!.name}}
+    </div>
+</div>

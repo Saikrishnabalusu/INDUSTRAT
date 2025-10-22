@@ -1,0 +1,23 @@
+
+<div class="container">
+    <div class="topNavBar">
+      <app-top-nav></app-top-nav>
+    </div>
+    <div class="time-card-nav-bar" *ngIf="uiService.decisionsViewType === decisionsViewType.CARD">
+      <app-time-card-nav-bar></app-time-card-nav-bar>
+    </div>
+    <div class="decision-card" *ngIf="uiService.decisionsViewType === decisionsViewType.CARD">
+      <app-decision-cards></app-decision-cards>
+    </div>
+    <div class="decision-menu" *ngIf="uiService.decisionsViewType === decisionsViewType.MENU">
+      <app-decision-menu></app-decision-menu>
+    </div>
+    <div class="bottom-nav">
+      <span> Industry Name: {{this.uiService.firmDetails.industry_name}}</span>
+      <span> Firm Number: {{this.uiService.firmDetails.firm_number}}</span>
+      <span>You are currently entering the decisions for the period {{this.uiService.firmDetails.period_number}}</span>
+    </div>
+<!--  <div>-->
+<!--    <app-budget-popup></app-budget-popup>-->
+<!--  </div>-->
+</div>

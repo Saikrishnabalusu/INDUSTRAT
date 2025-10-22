@@ -1,0 +1,140 @@
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+.logos {
+  background-color: #f7f7f7;
+  width: 50%;
+  height: auto;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  flex-flow: wrap;
+}
+
+#man-logo {
+  width: 90%;
+  height: auto;
+}
+
+.app-logo {
+  width: 80%;
+  height: auto;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.app-logo img {
+  width: inherit;
+  height: auto;
+}
+
+.login-form {
+  width: 50%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-flow: column;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-flow: column;
+}
+
+.invalid-input {
+  color: red;
+  font-size: 0.5rem;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.login-form .titles {
+  text-align: center;
+  width: 80%;
+  margin-bottom: 2rem;
+}
+
+.login-form .titles p {
+  font-size: 0.8rem;
+  color: #3E4245
+}
+
+.login-form .form-field {
+  width: 50%;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: 1.5rem;
+}
+
+.login-form .form-field  .input-box {
+  background: #f7f7f7;
+  height: 2.5rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-medium);
+  margin-top: 0.5rem;
+}
+
+.login-form .form-field  .input-box input {
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-medium);
+  border: none;
+  background: transparent;
+}
+
+::placeholder {
+  font-size: 0.8rem; /* Adjust the font size as needed */
+}
+
+.login-form .form-field .input-box img {
+  height: 1.5rem;
+  width: 1.5rem;
+}
+
+input:focus {
+  outline: none;
+}
+
+button {
+  border: none;
+  width: 100%;
+  height: 2.5rem;
+  background: #037F3B;
+  border-radius: 0.5rem;
+  margin-top: 1.5rem;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-bold);
+  cursor: pointer;
+  box-shadow: 0.5rem 0.5rem 0.3rem rgba(0, 0, 0, 0.1); /* Adding box shadow */
+}
+
+button:hover {
+  transition: transform 0.1s ease;
+  transform: scale(1.03);
+  border-radius: 0.5rem;
+  opacity: 1;
+}
+
+button:active {
+  transition: transform 0.1ms ease;
+  transform: scale(1);
+  border-radius: 0.5rem;
+  opacity: 1;
+}

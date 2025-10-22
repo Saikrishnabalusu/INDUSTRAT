@@ -1,0 +1,63 @@
+<!-- your-component-name.component.html -->
+<div class="container">
+  <div class="heading-bar">
+    <div class="title">Debt Position</div>
+    <div class="budget-summary-box">
+      <div class="parent">
+        <div class="child-div">
+          <div class="text-box">Loan For This Period</div>
+          <div class="number-box">
+            <input
+              [(ngModel)]="debtDetailsService.debtDetails.loanForThisPeriod"
+              (ngModelChange)="onDebtAmountChange($event)"
+              type="number"
+              name="loanAmount"
+            />
+          </div>
+        </div>
+        <div class="child-div">
+          <div class="text-box">Length Of Repayment Period</div>
+          <div class="number-box">
+            {{ debtDetailsService.debtDetails.lengthOfRepaymentPeriod }} Years
+          </div>
+        </div>
+      </div>
+      <div class="parent">
+        <div class="child-div">
+          <div class="text-box">Maximum Debt Allowed</div>
+          <div class="number-box">
+            $ {{ debtDetailsService.debtDetails.maximumDebtAllowed }}
+          </div>
+        </div>
+        <div class="child-div">
+          <div class="text-box">Rate Of Interest</div>
+          <div class="number-box">
+            {{ debtDetailsService.debtDetails.rateOfInterest }} %
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <ag-grid-angular
+    class="ag-theme-balham"
+    [gridOptions]="gridOptions"
+    oncontextmenu="return false;"
+    [rowClass]="'custom-hover'"
+    [rowData]="rowData"
+    (gridReady)="onGridReady($event)"
+  >
+  </ag-grid-angular>
+  <!-- space b/w two tables.... -->
+  <div style="height: 0.7rem"></div>
+  <!-- 2nd table declared here -->
+  <ag-grid-angular
+    class="ag-theme-balham"
+    [gridOptions]="gridOptions2"
+    oncontextmenu="return false;"
+    [rowClass]="'custom-hover'"
+    [columnDefs]="columnDefs2"
+    [rowData]="rowData2"
+    (gridReady)="onGridReady($event)"
+  >
+  </ag-grid-angular>
+</div>

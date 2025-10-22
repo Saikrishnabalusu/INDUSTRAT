@@ -1,0 +1,60 @@
+.time-card-nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.left {
+  order: 1;
+  width: 33%;
+}
+
+.time-card {
+  order: 2;
+  flex-grow: 1;
+  width: 33%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.open-btns {
+  order: 3;
+  display: flex;
+  width: 33%;
+  align-items: center;
+  justify-content: right;
+  margin-right: 1.7rem;
+  font-size: 0.7rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+.open-btns img {
+  height: 0.75rem;
+  width: 0.75rem;
+  padding: 0.2rem;
+}
+
+.open-btn-bg {
+  background: #EBEBEB;
+  border-radius: 1.2rem;
+  opacity: 1;
+  height: 2.0rem;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  margin-left: 0.3rem;
+  cursor: pointer;
+}
+
+.open-btn-bg:hover {
+  transform: scale(1.05);
+}
+
+.open-btn-bg:active {
+  transform: scale(1.01);
+}

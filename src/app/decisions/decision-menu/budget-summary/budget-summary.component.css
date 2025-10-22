@@ -1,0 +1,43 @@
+.budget-summary-box {
+  width: 36rem;
+  height: 7rem;
+  opacity: 1;
+}
+
+.budget-summary-box .parent{
+  display: flex;
+  height: 50%;
+  justify-content: center;
+  align-items: center;
+}
+
+.budget-summary-box .parent .child-div{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  color: #002E25;
+}
+
+.budget-summary-box .parent .child-div .number-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 6rem;
+  height: 2rem;
+  background: rgba(249, 250, 252, 0.5) 0% 0% no-repeat padding-box;
+  border-radius: 1rem;
+  font-size: 0.85rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.budget-summary-box .parent .child-div .text-box{
+  display: flex;
+  align-items: center;
+  width: 8rem;
+  height: 2rem;
+  opacity: 1;
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-semibold);
+  text-align: left;
+}
+

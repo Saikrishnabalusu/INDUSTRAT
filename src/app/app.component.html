@@ -1,0 +1,7 @@
+<router-outlet></router-outlet>
+<div *ngIf = "this.loading" class="spinner-wrapper">
+  <app-spinner></app-spinner>
+</div>
+<div class="error-wrapper" *ngIf = "this.validationService.error">
+  <app-error-popup></app-error-popup>
+</div>

@@ -1,0 +1,257 @@
+/* You can add global styles to this file, and also import other style files */
+@import "~ag-grid-community/styles/ag-grid.css";
+@import "~ag-grid-community/styles/ag-theme-alpine.css";
+
+@import "@fontsource/montserrat/100.css";
+@import "@fontsource/montserrat/200.css";
+@import "@fontsource/montserrat/300.css";
+@import "@fontsource/montserrat/400.css";
+@import "@fontsource/montserrat/500.css";
+@import "@fontsource/montserrat/600.css";
+@import "@fontsource/montserrat/700.css";
+@import "@fontsource/montserrat/800.css";
+@import "@fontsource/montserrat/900.css";
+
+:root {
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  min-width: 1080px;
+  font-family: Montserrat;
+  font-size: 20px;
+  overflow: visible;
+  height: 100%;
+}
+
+/*Hide the vertical scrollbar*/
+::-webkit-scrollbar {
+  width: 0;
+}
+
+/* Hide the increment and decrement buttons for number input */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield; /* Firefox */
+}
+
+.my-header-class {
+  white-space: normal;
+  display: block;
+  overflow: visible;
+  padding: 1px;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-semibold);
+}
+
+.ag-center-cols-viewport {
+  overflow-x: hidden;
+  font-weight: var(--font-weight-medium);
+}
+
+.ag-theme-balham {
+  --ag-odd-row-background-color: #edf4fc;
+}
+
+.ag-row-odd {
+  background-color: #edf4fc;
+}
+
+.ag-theme-balham .ag-header-cell {
+  border-right: 1px solid #efeff0;
+}
+
+.ag-root-wrapper {
+  border: 2px solid #efeff0;
+}
+
+.ag-cell-inline-editing,
+.ag-cell-focus {
+  border: 2px solid #6366f1 !important;
+  border-radius: 2px;
+}
+
+.ag-header {
+  border-bottom: 2px solid #efeff0;
+}
+
+.ag-header-cell-label {
+  justify-content: center;
+  text-align: center;
+}
+
+.ag-theme-balham .ag-cell {
+  border-right: 1px solid #efeff0;
+  text-align: center;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.cell-font {
+}
+
+.ag-header-cell {
+}
+
+.ag-header-group-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-weight-semibold);
+}
+
+.ag-popup-editor {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 0 !important;
+  left: 0 !important;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 900;
+}
+
+#spec-code-grid .ag-root-wrapper {
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+}
+
+/*Optional: If you want to hide the scrollbar track (the background behind the scrollbar)*/
+/*::-webkit-scrollbar-track {*/
+/*display: none;*/
+/*}*/
+
+@font-face {
+  font-family: Clash Grotesk;
+  font-weight: bold;
+  src: url(assets/fonts/ClashGrotesk_Complete/ClashGrotesk-Bold.otf)
+    format("opentype");
+}
+
+@font-face {
+  font-family: Clash Grotesk;
+  font-weight: 200;
+  src: url(assets/fonts/ClashGrotesk_Complete/ClashGrotesk-Extralight.otf)
+    format("opentype");
+}
+
+@font-face {
+  font-family: Clash Grotesk;
+  font-weight: 300;
+  src: url(assets/fonts/ClashGrotesk_Complete/ClashGrotesk-Light.otf)
+    format("opentype");
+}
+
+@font-face {
+  font-family: Clash Grotesk;
+  font-weight: 500;
+  src: url(assets/fonts/ClashGrotesk_Complete/ClashGrotesk-Medium.otf)
+    format("opentype");
+}
+
+@font-face {
+  font-family: Clash Grotesk;
+  font-weight: normal;
+  src: url(assets/fonts/ClashGrotesk_Complete/ClashGrotesk-Regular.otf)
+    format("opentype");
+}
+
+@font-face {
+  font-family: Clash Grotesk;
+  font-weight: 600;
+  src: url(assets/fonts/ClashGrotesk_Complete/ClashGrotesk-Semibold.otf)
+    format("opentype");
+}
+
+.no-select {
+  /* Disable text selection */
+  user-select: none;
+  -moz-user-select: none; /* For Firefox */
+  -webkit-user-select: none; /* For Chrome, Safari, and Opera */
+}
+
+.product-management:hover {
+  background: #f5e5fd;
+}
+
+.research-and-development:hover {
+  background: #e3f8fb;
+}
+
+.sales-force:hover {
+  background: #fee5e1;
+}
+
+.corporate-communications:hover {
+  background: #e2e8ff;
+}
+
+.technical-force:hover {
+  background: #e3f8fb;
+}
+
+.licensing:hover {
+  background: #fcdcda;
+}
+
+.market-research:hover {
+  background: #f5e5fd;
+}
+
+.fund-transfer:hover {
+  background: #d5eeff;
+}
+
+.debt:hover {
+  background: #fcfecb;
+}
+
+.company-reports:hover {
+  background: #e2e8ff;
+}
+
+.market-research-reports:hover {
+  background: #e3f8fb;
+}
+
+.extra-market-research-reports:hover {
+  background: #f5e5fd;
+}
+
+.budget-report:hover {
+  background: #e2e8ff;
+}
+
+.target-contribution:hover {
+  background: #fcfecb;
+}
+
+.mail-box:hover {
+  background: #fee5e1;
+}
+
+.decision-support:hover {
+  background: #d5eeff;
+}
+
+.template-contracts:hover {
+  background: #e3f8fb;
+}
